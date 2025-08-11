@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="_css/style.css">
+    <title>Super Açaiajin</title>
+</head>
+
+<body>
+    <h1>FORMULARIO SUPERAÇAIAJIN</h1>
+    <form>
+        <fieldset >
+            <legend>Dados Pessoais:</legend>
+            Nome:<br>
+            <input type="text" name="nome"  class="dados"><br><br>
+            Idade:<br>
+            <input type="number" name="idade" class="dados"><br><br>
+            Telefone: <br>
+            <input type="tel" name="telefone" class="dados"><br><br>
+            Endereço:<br>
+            <input type="text" name="endereco" class="dados"><br><br>
+            Planeta de Origem:<br>
+            <select name="lista" id="planeta" class="selects">
+                <option class="selects">Planeta Terra</option>
+                <option class="selects">Planeta Sadala</option>
+                <option class="selects">Planeta Vegeta</option>
+                <option class="selects">Outros</option>
+            </select>
+        </fieldset>
+    </form>
+    <br>
+    <form>
+        <fieldset>
+            <legend>Dados extras:</legend>
+            Raça do Universo 7 preferida:
+            <select name="lista" class="extras">
+                <option>Terráqueos</option>
+                <option>Saiyajins</option>
+                <option>Tsufurujins</option>
+                <option>Raça de Freeza</option>
+                <option>Outros</option>
+            </select>
+            <br>
+            <label>Trabalho:</label>
+            <input type="radio" name="gosto">Autonomo
+            <input type="radio" name="gosto">Empregado CLT
+            <input type="radio" name="gosto">Empresario
+            <input type="radio" name="gosto">Tipo Goku
+        </fieldset>
+    </form>
+    <br>
+    <form>
+        <fieldset>
+            <legend>Seu açai é perfeito de que jeito?</legend>
+            <input type="checkbox" name="puro">Puro
+            <input type="checkbox" name="banana">Com Banana
+            <input type="checkbox" name="morango">Com Morango
+            <input type="checkbox" name="granola">Com Granola
+            <input type="checkbox" name="terra">Tem gosto de Terra
+        </fieldset>
+    </form>
+    <br>
+    <form>
+        <fieldset>
+            <legend>Qual o tamanho preferido?</legend>
+            <input type="radio" name="gosto">500ml
+            <input type="radio" name="gosto">300ml
+            <input type="radio" name="gosto">100ml
+            <input type="radio" name="gosto">Casquinha
+            <input type="radio" name="gosto">Qual parte do gosto de terra voce nao entendeu?
+        </fieldset>
+    </form>
+    <br>
+    <form>
+        <fieldset>
+            Observações:<br>
+            <textarea id="obs">Escreva suas observações...Eu gosto de açai porque...</textarea>
+        </fieldset>
+    </form>
+    <br>
+    <form>
+        <input type="button" name="enviar" value="ENVIAR" class="botao">
+        <input type="submit" name="limpar" value="LIMPAR" class="botao">
+    </form>
+</body>
+
+</html>
